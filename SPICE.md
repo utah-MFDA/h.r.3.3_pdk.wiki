@@ -5,13 +5,14 @@ Download the appropriate set-up scripts and make sure tcsh sources them. What th
 # Commands and running code
 
 To compile code with HSPICE analyze the results with Custom Waveview simply run:
-HSPICE:
+
+#### HSPICE:
 
 <code>hspice srcipt.sp</code>
 
-Custom Waveview
+#### Custom Waveview:
 
-<code>wv result.sw#</code>
+<code>wv result.sw#(or .tr#, .sp)</code>
 
 ## SPICE
 
