@@ -5,4 +5,4 @@ Welcome to the component_library wiki!
 # Library Content
 * Modules
 * [Test Benches](https://github.com/utah-MFDA/component_library/wiki/Test-Benches)
-* Compiling with SPICE
+* [Compiling with SPICE](https://github.com/utah-MFDA/component_library/wiki/SPICE)
