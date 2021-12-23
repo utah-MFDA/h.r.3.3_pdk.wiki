@@ -1,4 +1,4 @@
-How to compile SPICE scripts and validate with Custom Waveview
+This page will describe how to compile SPICE scripts and validate with Custom Waveview
 
 Download the appropriate set-up scripts and make sure tcsh sources them. What this does is link the terminal command to the tool locations. This is critical to run HSPICE and Custom Waveview.
 
