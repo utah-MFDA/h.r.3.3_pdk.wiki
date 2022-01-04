@@ -2,7 +2,7 @@
 [Install guide](https://iverilog.fandom.com/wiki/Installation_Guide#Installation_From_Source)
 
 # No machine access
-[Acces instructions](https://www.cade.utah.edu/faqs/do-you-have-instructions-on-using-nxnomachine/)
+[Access instructions](https://www.cade.utah.edu/faqs/do-you-have-instructions-on-using-nxnomachine/)
 ## ssh
 
 `ssh -Y <username>@<machine_name>.eng.utah.edu`
