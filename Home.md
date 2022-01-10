@@ -6,3 +6,4 @@ Welcome to the component_library wiki!
 * Modules
 * [Test Benches](https://github.com/utah-MFDA/component_library/wiki/Test-Benches)
 * [Compiling with SPICE](https://github.com/utah-MFDA/component_library/wiki/SPICE)
+* Smart toilet test circuit
