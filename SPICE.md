@@ -55,7 +55,7 @@ Examples of probe and print statements of internal nodes:
 
 <code>.print I(x1.plus)</code>
 
-<code>.probe tran I(X1.int1)</code>
+<code>.probe tran I(x1.int1)</code>
 
 <code>int1</code> and <code>plus</code> are internal nodes of va_fnc
 
