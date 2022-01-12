@@ -47,7 +47,8 @@ branch (int1, int2) br1;
 analog begin
 </code></pre>
 
-Instantiated in SPICE:
+Instantiated in HSPICE in the netlist:
+
 <code>x1 1 2 va_fnc</code>
 
 Examples of probe and print statements of internal nodes:
