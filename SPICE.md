@@ -57,7 +57,7 @@ Examples of probe and print statements of internal nodes:
 
 <code>.probe tran I(X1.int1)</code>
 
-int1 is an internal node of va_fnc
+<code>int1</code> and <code>plus</code> are internal nodes of va_fnc
 
 from HSPICE User Guide: Simulation and Analysis, B-2008.09, pg 789
 
