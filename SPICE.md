@@ -31,9 +31,39 @@ and output a couple files:
 .tr# a transient command that runs from a .tran block that requires more setup with the potential/flow sources
     (more later start with PWL command)
 
+### Probing and printing HSPICE modules
+
+With Verilog modules the probing and printing I() and V() is different from the regular element implementation. You will need to specify the the module and the internal port with probe and print.
+
+Example Verilog module:
+<pre><code>
+module va_fnc(plus, minus);
+inout plus, minus;
+electrical plus, minus;
+electrical int1, int2;
+branch (int1, int2) br1;
+//creates an internal branch br1 between internal
+//nodes int1 and int2;
+analog begin
+</code></pre>
+
+Instantiated in SPICE:
+<code>x1 1 2 va_fnc</code>
+
+Examples of probe and print statements of internal nodes:
+
+<code>.print I(x1.plus)</code>
+
+<code>.probe tran I(X1.int1)</code>
+
+int1 is an internal node of va_fnc
+
+from HSPICE User Guide: Simulation and Analysis, B-2008.09, pg 789
+
 ## Waveview
 
 This program is useful for displaying results and debugging spice scripts. You can read from .sp, tr#, and sw# for analysis. It is useful to use waveview on .sp scripts to check the circuit/block connections, and variable values.
 
 Using Waveview on .tr# and .sw# scripts to analyze the output signals. Be aware that some changes will not be simulated with .dc (.sw) commands and may require using .tran (.tr) commands instead (active components)
+
 
