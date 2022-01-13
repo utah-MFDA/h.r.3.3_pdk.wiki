@@ -1,1 +1,39 @@
 # Chip layout
+
+![](https://github.com/utah-MFDA/component_library/blob/master/wiki_pictures/smart_toilet_diagram.png)
+
+# Global Values
+
+## Pressure
+P_A = P_B = P_C = 34.45 kPa
+P_out = 0 Pa
+
+## Concentration
+C_A = 1.00 ppm
+C_B = 0.00 ppm
+
+## Viscosity
+nu  = 0.001 Pa*s (water at 20 deg C)
+
+# Component Values
+
+## Serpentine Channel A
+**Resistence (R_A):** 30296.59
+**Footpint width:** 0.001064 m, **Bends:** 5
+
+# Test Plan
+
+## Zone 1 (isolated)
+**Nodes:** A (in), D1 (out)
+**Component(s):** Serpentine Channel
+
+### Analytical Results
+
+|         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
+|---------|-------------------|---------------------|-------------------------|
+| Node A  | 34450.00          | 1.14                | 1.00                    |
+| Node D1 | 0.00              | 1.14                | 1.00                    |
+
+### Simulated Results
+
+
