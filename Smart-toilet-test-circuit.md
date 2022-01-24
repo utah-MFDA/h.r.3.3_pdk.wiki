@@ -24,6 +24,11 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 
 **Footpint width:** 0.001064 m, **Bends:** 5
 
+## Straight Channel B
+**Resistence (R_B):** 25/225*R_A = 3366.29
+
+**Length:** 0.00071 m
+
 # Test Plan
 
 ## Zone 1 (isolated)
