@@ -69,4 +69,20 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 | Node B  | 17200             | -0.569              | ?                       | 
 | Node D1 | 0                 | -0.569              | ?                       |
 
+## Zone 2 (isolated)
+**Nodes:** B (in), D2 (out)
 
+**Component(s):** Straight Channel
+
+### Analytical Results
+
+|         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
+|---------|-------------------|---------------------|-------------------------|
+| Node B  | 34450.00          | 10.23               | 0.00                    |
+| Node D2 | 0.00              | 10.23               | 0.00                    |
+
+### Simulated Results
+|         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
+|---------|-------------------|---------------------|-------------------------|
+| Node B  |                   |                     |                         |
+| Node D2 |                   |                     |                         |
