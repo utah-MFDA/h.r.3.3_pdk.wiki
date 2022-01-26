@@ -46,8 +46,8 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 ### Simulated Results
 |         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
 |---------|-------------------|---------------------|-------------------------|
-| Node A  | 34000             | -1.14               | ?                       |
-| Node D1 | 0.00              | -1.14               | ?                       |
+| Node A  | 34000             | -1.14               | -1.00                   |
+| Node D1 | 0.00              | -1.14               | 1.00                    |
 
 ## Zone 1 (duplicated)
 **Nodes:** A (in), B (middle), D1 (out)
