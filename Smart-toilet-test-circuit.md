@@ -84,5 +84,5 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 ### Simulated Results
 |         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
 |---------|-------------------|---------------------|-------------------------|
-| Node B  | 34400             | -10.2               | ?                       |
-| Node D2 | 0                 | -10.2               | ?                       |
+| Node B  | 34400             | -10.2               | 0.00                    |
+| Node D2 | 0                 | -10.2               | 0.00                    |
