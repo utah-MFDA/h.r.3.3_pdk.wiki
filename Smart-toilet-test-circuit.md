@@ -29,6 +29,11 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 
 **Length:** 0.00071 m
 
+## Mixer D
+**Resistance (one length, R_ch):** 473.81
+
+**Length:** 0.0001 m
+
 # Test Plan
 
 ## Zone 1 (isolated)
@@ -46,8 +51,8 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 ### Simulated Results
 |         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
 |---------|-------------------|---------------------|-------------------------|
-| Node A  | 34000             | -1.14               | -1.00                   |
-| Node D1 | 0.00              | -1.14               | 1.00                    |
+| Node A  | 34000             | -1.14               | ?                       |
+| Node D1 | 0.00              | -1.14               | ?                       |
 
 ## Zone 1 (duplicated)
 **Nodes:** A (in), B (middle), D1 (out)
@@ -65,9 +70,9 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 ### Simulated Results
 |         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
 |---------|-------------------|---------------------|-------------------------|
-| Node A  | 34450             | -0.569              | -1.00                   |
-| Node B  | 17200             | -0.569              | 1.00                    | 
-| Node D1 | 0                 | -0.569              | 1.00                    |
+| Node A  | 34450             | -0.569              | ?                       |
+| Node B  | 17200             | -0.569              | ?                       | 
+| Node D1 | 0                 | -0.569              | ?                       |
 
 ## Zone 2 (isolated)
 **Nodes:** B (in), D2 (out)
@@ -84,5 +89,22 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 ### Simulated Results
 |         | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
 |---------|-------------------|---------------------|-------------------------|
-| Node B  | 34400             | -10.2               | 0.00                    |
-| Node D2 | 0                 | -10.2               | 0.00                    |
+| Node B  | 34400             | -10.2               | ?                       |
+| Node D2 | 0                 | -10.2               | ?                       |
+
+## Zones 1 and 2 (connected)
+**Nodes:** A (in), B (in), Dout (out)
+
+**Component(s):** Serpentine, Straight Channel, T-junction
+
+### Expected results
+
+1. Flow rate in = Flow rate out
+
+Q_A + Q_B = Q_Dout
+
+2. delP = QR (for each nodeset)
+
+P_A - P_D1 = Q_A * 30296.59
+
+P_B - P_D2 = Q_B * 3840.1
