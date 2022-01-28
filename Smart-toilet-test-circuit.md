@@ -92,6 +92,27 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 | Node B  | 34400             | -10.2               | ?                       |
 | Node D2 | 0                 | -10.2               | ?                       |
 
+## Mixer (isolated)
+**Nodes:** D1 (in), D2 (in), Dout (out)
+
+**Component(s):** T-Junction
+
+### Analytical Results
+
+|           | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
+|-----------|-------------------|---------------------|-------------------------|
+| Node D1   | 34450.00          |                     | 1.00                    |
+| Node D2   | 34450.00          |                     | 0.00                    |
+| Node Dout | 0.00              |                     | 0.50                    |
+
+### Simulated Results
+|           | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
+|-----------|-------------------|---------------------|-------------------------|
+| Node D1   |                   |                     |                         |
+| Node D2   |                   |                     |                         |
+| Node Dout |                   |                     |                         |
+
+
 ## Zones 1 and 2 (connected)
 **Nodes:** A (in), B (in), Dout (out)
 
