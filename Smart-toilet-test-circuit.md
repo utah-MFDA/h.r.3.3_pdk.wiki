@@ -29,6 +29,16 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 
 **Length:** 0.00071 m
 
+## Serpentine Channel C
+**Resistence (R_C):** 4201126.745088
+
+**Footpint width:** 0.01362 m, **Bends:** 64
+
+## Serpentine Channel D
+**Resistence (R_D):** 30296.59
+
+**Footpint width:** 0.001064 m, **Bends:** 5
+
 ## Mixer D
 **Resistance (one length, R_ch):** 473.81
 
