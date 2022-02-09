@@ -44,6 +44,11 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 
 **Length:** 0.0001 m
 
+## Mixer E
+**Resistance (one length, R_ch):** 473.81
+
+**Length:** 0.0001 m
+
 # Test Plan
 
 ## Zone 1 (isolated)
