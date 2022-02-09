@@ -114,7 +114,7 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 
 ### Analytical Results
 
-|           | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
+|           | **Pressure (Pa)** | **Flow Rate (m^3/s)** | **Concentration (ppm)** |
 |-----------|-------------------|---------------------|-------------------------|
 | Node D1   | 34450.00          |                     | 1.00                    |
 | Node D2   | 34450.00          |                     | 0.00                    |
@@ -128,19 +128,19 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 | Node Dout |                   |                     |                         |
 
 
-## Zones 1 and 2 (connected)
-**Nodes:** A (in), B (in), Dout (out)
+## Full Chip Flow test
+Success condition: sum(flow rates in) = sum(flow rates out) (satisfies conservation of mass)
 
-**Component(s):** Serpentine, Straight Channel, T-junction
+Flow rates in:
 
-### Expected results
+Q(A) = 10.1 m^3/s
 
-1. Flow rate in = Flow rate out
+Q(B) = 10.8 m^3/s
 
-Q_A + Q_B = Q_Dout
+Q(C) = 4.93 m^3/s
 
-2. delP = QR (for each nodeset)
+Q(A) + Q(B) + Q(C) = 25.83 m^3/s
 
-P_A - P_D1 = Q_A * 30296.59
+Flow rate out:
 
-P_B - P_D2 = Q_B * 3840.1
+Q(F) = 25.8 m^3/s
