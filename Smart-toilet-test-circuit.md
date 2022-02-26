@@ -107,26 +107,23 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 | Node B  | 34400             | -10.2               | ?                       |
 | Node D2 | 0                 | -10.2               | ?                       |
 
-## Mixer (isolated)
+## Mixer Flow test (isolated)
 **Nodes:** D1 (in), D2 (in), Dout (out)
 
 **Component(s):** T-Junction
 
-### Analytical Results
+|           | **Analytical** | **Simulated** | **Percent Error** |
+|-----------|----------------|---------------|-------------------|
+| Q1 (m^3/s)| 24             | 27.3          | 1.2%              |
+| Q2        | 24             | 27.3          | 1.2%              |
+| Qout      | 48             | 54.5          | 1.4%              |
+| Pi (Pa)   | 22967          | 23000         | 0.1%              |
 
-|           | **Pressure (Pa)** | **Flow Rate (m^3/s)** | **Concentration (ppm)** |
-|-----------|-------------------|---------------------|-------------------------|
-| Node D1   | 34450.00          |                     | 1.00                    |
-| Node D2   | 34450.00          |                     | 0.00                    |
-| Node Dout | 0.00              |                     | 0.50                    |
+# Zones 1 and 2 Flow test
 
-### Simulated Results
-|           | **Pressure (Pa)** | **Flow Rate (L/s)** | **Concentration (ppm)** |
-|-----------|-------------------|---------------------|-------------------------|
-| Node D1   |                   |                     |                         |
-| Node D2   |                   |                     |                         |
-| Node Dout |                   |                     |                         |
+**Nodes:** D1 (in), D2 (in), Dout (out)
 
+**Component(s):** T-Junction
 
 ## Full Chip Flow test
 Success condition: sum(flow rates in) = sum(flow rates out) (satisfies conservation of mass)
