@@ -20,12 +20,12 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 # Component Values
 
 ## Serpentine Channel A
-**Resistence (R_A):** 30296.59
+**Resistence (R_A):** 30296.58710400001
 
 **Footpint width:** 0.001064 m, **Bends:** 5
 
 ## Straight Channel B
-**Resistence (R_B):** 25/225*R_A = 3366.29
+**Resistence (R_B):** 25/225*R_A = 3369.4512600000007
 
 **Length:** 0.00071 m
 
@@ -40,7 +40,7 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 **Footpint width:** 0.001064 m, **Bends:** 5
 
 ## Mixer D
-**Resistance (one length, R_ch):** 473.81
+**Resistance (one length, R_ch):** 474.5706000000002
 
 **Length:** 0.0001 m
 
