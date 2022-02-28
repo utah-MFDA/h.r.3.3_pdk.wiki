@@ -121,9 +121,16 @@ nu  = 0.001 Pa*s (water at 20 deg C)
 
 # Zones 1 and 2 Flow test
 
-**Nodes:** D1 (in), D2 (in), Dout (out)
+**Nodes:** A (in), B (in), D1, D2, Dout (out)
 
-**Component(s):** T-Junction
+**Component(s):** Serpentine A, Straight B, T-Junction D
+
+|           | **Analytical** | **Simulated** | **Percent Error** |
+|-----------|----------------|---------------|-------------------|
+| Q1 (m^3/s)| 1              | 26.1          | 2510%             |
+| Q2        | 7.9            | 27.7          | 250.6%            |
+| Qout      | 8.9            | 53.8          | 504.5%            |
+| Pi (Pa)   | 4201           | 22700         | 440.3%            |
 
 ## Full Chip Flow test
 Success condition: sum(flow rates in) = sum(flow rates out) (satisfies conservation of mass)
